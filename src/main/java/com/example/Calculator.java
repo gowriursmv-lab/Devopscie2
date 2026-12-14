@@ -20,4 +20,9 @@ public class Calculator {
             throw new ArithmeticException("Cannot divide by zero");
         return a / b;
     }
+
+    // Intentional code smell: unused private method
+    private void printResult() {
+        System.out.println("Result");
+    }
 }
