@@ -4,25 +4,27 @@ package com.example;
 public class Calculator {
 
     public int add(int a, int b) {
+        System.out.println("Addition performed");
         return a + b;
     }
 
     public int subtract(int a, int b) {
+        System.out.println("Subtraction performed");
         return a - b;
     }
 
     public int multiply(int a, int b) {
+        System.out.println("Multiplication performed");
         return a * b;
     }
 
     public int divide(int a, int b) {
-        if (b == 0)
-            throw new ArithmeticException("Cannot divide by zero");
-        return a / b;
-    }
+        System.out.println("Division performed");
 
-    // Intentional code smell: unused private method
-    private void printResult() {
-        System.out.println("Result");
+        if (b == 0) {
+            throw new ArithmeticException("Cannot divide by zero");
+        }
+
+        return a / b;
     }
 }
